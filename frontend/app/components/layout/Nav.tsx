@@ -69,9 +69,9 @@ export default function Nav() {
               <Link href="/">
                 <Image
                   src="/logocor.svg"
-                  height={64}
-                  width={143}
-                  className="h-[48px] w-auto object-contain sm:h-[56px] lg:h-[64px]"
+                  height={30}
+                  width={142}
+                  className="h-[22px] w-auto object-contain sm:h-[26px] lg:h-[30px]"
                   alt="Corvus"
                 />
               </Link>
